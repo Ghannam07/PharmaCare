@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title> PharmaCare-AboutUs </title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <link href="https://fonts.googleapis.com/css?family=Rubik:400,700|Crimson+Text:400,400i" rel="stylesheet">
+    <link rel="stylesheet" href="fonts/icomoon/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/jquery-ui.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+
+
+    <link rel="stylesheet" href="css/aos.css">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/custom.css">
+
+</head>
+
+<body>
+    <div id="page-loader" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: var(--bg-color); display: flex; justify-content: center; align-items: center; z-index: 9999; transition: opacity 0.5s ease;">
+        <div style="text-align: center;">
+            <div class="loader" style="display: block;"></div>
+            <h3 style="margin-top: 20px; color: var(--primary-color);">Loading About Us...</h3>
+        </div>
+    </div>
+    <div class="toast-notification" id="toast-notification" aria-live="polite">
+        <i class="fas fa-check-circle"></i>
+        <span id="toast-message">Item added to cart!</span>
+    </div>
+
+    <div class="site-wrap">
+        <div class="site-navbar py-2">
+            <div class="container">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div class="logo">
+                        <div class="site-logo">
+                            <a href="index.html" class="js-logo-clone">PharmaCare</a>
+                        </div>
+                    </div>
+                    <div class="main-nav d-none d-lg-block">
+                        <nav class="site-navigation text-right text-md-center" role="navigation">
+                            <ul class="site-menu js-clone-nav d-none d-lg-block">
+                                <li class="active"><a href="index.html">Home</a></li>
+                                <li><a href="shop.html">Store</a></li>
+
+
+                                <li class="has-children">
+                                    <a href="#">Categories</a>
+                                    <ul class="dropdown">
+
+                                        <li><a style="color:black !important" href="#">Supplements</a></li>
+                                        <li class="has-children">
+                                            <a style="color:black !important" href="#">Vitamins</a>
+                                            <ul class="dropdown">
+                                                <li><a style="color:black !important" href="#">Supplements </a></li>
+                                                <li><a style="color:black !important" href="#">Vitamins</a></li>
+                                                <li><a style="color:black !important" href="#">Diet &amp; Nutrition</a></li>
+                                                <li><a style="color:black !important" href="#">Tea &amp; Coffee</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a style="color:black !important" href="#">Diet &amp; Nutrition</a></li>
+                                        <li><a style="color:black !important" href="#">Tea &amp; Coffee</a></li>
+                                    </ul>
+                                </li>
+
+
+
+                                <li><a href="about.html">About</a></li>
+                                <li><a href="contact.html">Contact</a></li>
+                                <!-- Sidebar Navigation Menu -->
+
+                            </ul>
+
+                        </nav>
+                    </div>
+
+                    <div class="icons d-flex align-items-center">
+                        <a href="#" class="icons-btn d-inline-block js-search-open"><span class="icon-search"></span></a>
+
+                        <a href="cart.html" class="icons-btn d-inline-block bag position-relative">
+                            <span class="icon-shopping-bag"></span>
+                            <span class="number" id="cart-count">0</span>
+                        </a>
+
+                        <div class="user-icon position-relative">
+                            <a href="#" class="icons-btn d-inline-block">
+                                <span class="icon-user"></span>
+                            </a>
+                            <div class="user-dropdown">
+                                <a href="../../Login - Sign up pages/LoginPage.html">Sign In</a>
+                                <a href="../../Login - Sign up pages/SignUpPage.html">Sign Up</a>
+                                <a href="account.html">My Account</a>
+                            </div>
+                        </div>
+                        <button id="theme-toggle-btn" class="btn  ml-2">
+                            <span class="moon-icon">🌙</span>
+                            <span class="sun-icon" style="display: none;">☀️</span>
+                        </button>
+                        <a href="#" class="site-menu-toggle js-menu-toggle ml-3 d-inline-block d-lg-none">
+                            <span class="icon-menu"></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="site-blocks-cover inner-page" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/bg_3.jpg');">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto text-center py-5">
+                        <h1 class="text-white mb-4">Your Trusted Healthcare Partner</h1>
+                        <p class="lead text-white">At PharmaCare, we blend decades of pharmacy expertise with compassionate care to keep your family healthy.</p>
+                        <a href="shop.html" class="btn btn-danger btn-lg mt-3">Explore Our Products</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="site-section bg-white py-5">
+            <div class="container">
+                <div class="row align-items-center">
+                    <!-- Image: A simple, candid photo of your early days (e.g., original storefront) -->
+                    <div class="col-md-6 mb-4 mb-md-0">
+                        <img src="images/Pharmapic.jpg" alt="a picture of a pharmacy from the inside" class="img-fluid rounded">
+                    </div>
+                    <div class="col-md-6 pl-md-5">
+                        <h2 class="text-danger mb-4">How It Began</h2>
+                        <p class="lead">In 2010, we opened our doors as a modest neighborhood pharmacy in Amman, with just a single shelf of medicines and a big dream: to serve our community with care and honesty.</p>
+                        <p>Back then, we knew every customer by name. We’d listen to their stories, remember their prescriptions, and even deliver medicines by hand to those who couldn’t visit us. That personal touch became our foundation.</p>
+                        <p>Today, though we’ve grown, we still hold onto those early values. Every recommendation, every product we stock, and every smile we share is a reflection of where we started.</p>
+                        <div class="mt-4">
+                            <a href="contact.html" class="btn btn-outline-danger">Contact Our Team</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="site-section bg-white py-5 border-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <!-- Text Content (Left Side) -->
+                    <div class="col-md-6 pr-md-5 order-md-1 order-2">
+                        <h2 class="text-danger mb-4">Why Choose PharmaCare?</h2>
+                        <p class="lead">We combine <strong>expertise</strong>, <strong>speed</strong>, and <strong>unmatched reliability</strong>—so you get the right care, without the wait.</p>
+
+                        <div class="feature-list">
+                            <div class="media mb-4">
+                                <div class="icon-box bg-danger text-white mr-4">
+                                    <span class="icon-medkit"></span>
+                                </div>
+                                <div class="media-body">
+                                    <h5 class="mt-0">Expert Pharmacists</h5>
+                                    <p class="mb-0">Our licensed team stays updated on the latest treatments to provide precise, evidence-based recommendations.</p>
+                                </div>
+                            </div>
+
+                            <div class="media mb-4">
+                                <div class="icon-box bg-danger text-white mr-4">
+                                    <span class="icon-clock"></span>
+                                </div>
+                                <div class="media-body">
+                                    <h5 class="mt-0">Same-Day Delivery</h5>
+                                    <p class="mb-0">Order by 2 PM, get it before sunset.</p>
+                                </div>
+                            </div>
+
+                            <div class="media mb-4">
+                                <div class="icon-box bg-danger text-white mr-4">
+                                    <span class="icon-lock"></span>
+                                </div>
+                                <div class="media-body">
+                                    <h5 class="mt-0">Privacy Guaranteed</h5>
+                                    <p class="mb-0">Discreet packaging and confidential consultations—your health data stays protected.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="shop.html" class="btn btn-danger mt-3">Shop with Confidence</a>
+                    </div>
+
+                    <!-- Image (Right Side) -->
+                    <div class="col-md-6 mb-4 mb-md-0 order-md-2 order-1">
+                        <img src="images/pharmacistconsult.png" alt="Professional pharmacy consultation" class="img-fluid rounded shadow">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="site-section site-section-sm site-blocks-1 border-0" data-aos="fade">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 col-lg-4 d-lg-flex mb-4 mb-lg-0 pl-4" data-aos="fade-up" data-aos-delay="">
+                        <div class="icon mr-4 align-self-start">
+                            <span class="icon-truck text-gray"></span>
+                        </div>
+                        <div class="text">
+                            <h2 class="text-danger">Shipping</h2>
+                            <p class="text-dark">
+                                Delivery is available for just 0.5 JOD within Jubeiha and 1 JOD to other areas of Amman.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 d-lg-flex mb-4 mb-lg-0 pl-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="icon mr-4 align-self-start">
+                            <span class="icon-refresh2 text-gray"></span>
+                        </div>
+                        <div class="text">
+                            <h2 class="text-danger">Free Returns</h2>
+                            <p class="text-dark">
+                                We offer free returns within 48 hours for unopened, unused items in their original packaging with the original receipt.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 d-lg-flex mb-4 mb-lg-0 pl-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="icon mr-4 align-self-start">
+                            <span class="icon-help text-gray"></span>
+                        </div>
+                        <div class="text">
+                            <h2 class="text-danger">Customer Support</h2>
+                            <p class="text-dark">
+                                Need Help? Our customer service team is here to assist you with any product inquiries, purchases, or refunds.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="site-section bg-light" data-aos="fade">
+            <!-- Removed custom-border-bottom -->
+            <div class="container">
+                <div class="row justify-content-center mb-4">
+                    <!-- Reduced mb-5 to mb-4 -->
+                    <div class="col-12 text-center">
+                        <!-- Changed to full width col-12 -->
+                        <h2 class="text-danger">The Team</h2>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <!-- Removed extra spacing classes -->
+                        <div class="text-center">
+                            <!-- Removed block-38 classes -->
+                            <img src="images/Noprofile.webp" alt="Dr. Ali Mohammad" class="mb-3 rounded-circle" style="width: 150px; height: 150px; object-fit: cover;">
+                            <h3 class="h4 text-dark">Dr. Ali Mohammad</h3>
+                            <p class="text-danger mb-2">Chief Pharmacist</p>
+                            <p class="text-dark">Over 15 years of experience in clinical pharmacy and patient care.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="text-center">
+                            <img src="images/Noprofile.webp" alt="Ahmad Suleiman" class="mb-3 rounded-circle" style="width: 150px; height: 150px; object-fit: cover;">
+                            <h3 class="h4 text-dark">Ahmad Suleiman</h3>
+                            <p class="text-danger mb-2">Senior Pharmacy Assistant</p>
+                            <p class="text-dark">Provides personalized medication guidance to our customers.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="text-center">
+                            <img src="images/Noprofile.webp" alt="Omar Faris" class="mb-3 rounded-circle" style="width: 150px; height: 150px; object-fit: cover;">
+                            <h3 class="h4 text-dark">Omar Faris</h3>
+                            <p class="text-danger mb-2">IT Systems Manager</p>
+                            <p class="text-dark">Maintains our digital platforms and optimizes website performance.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="chat-widget">
+            <div class="chat-button" id="chat-button" aria-label="Open chat">
+                <i class="fas fa-comments"></i>
+                <span class="notification-badge">1</span>
+            </div>
+            <div class="chat-panel bg-white rounded shadow-sm" id="chat-panel" style="display: none;">
+                <div class="chat-header text-white p-3 d-flex justify-content-between align-items-center" style="background-color:blue">
+                    <h5 class="m-0">PharmaCare Support</h5>
+                    <button class="close-chat bg-transparent border-0 text-white" id="close-chat" aria-label="Close chat">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="chat-messages p-3" id="chat-messages" style="height: 300px; overflow-y: auto;">
+                    <div class="message bot-message mb-3">
+                        <p class="mb-1">Hello! How can we help you today?</p>
+                        <small class="text-muted">Just now</small>
+                    </div>
+                </div>
+
+
+
+                <div class="chat-input">
+                    <input type="text"
+                           id="message-input"
+                           placeholder="Type a message..." />
+                    <button id="send-button">Send</button>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <a href="#" id="back-to-top" class="btn  rounded-circle p-3" style="position: fixed; bottom: 20px; right: 20px; display: none;background-color:blue">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+
+    <footer class="site-footer bg-light">
+        <div class="container">
+            <div class="row pt-5 mt-5">
+                <div class="col-md-4 mb-5">
+                    <h3>About Us</h3>
+                    <p>
+                        At PharmaCare, we're committed to providing trusted healthcare solutions to our community. With years of experience in our physical pharmacy, we've now expanded online to bring you the same quality care, convenience, and reliability.
+                    </p>
+                </div>
+                <div class="col-md-4 mb-5">
+                    <h3>Quick Links</h3>
+                    <ul class="list-unstyled footer-link">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Store</a></li>
+                        <li><a href="contact.html">Get In Touch</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-5">
+                    <h3>Contact Info</h3>
+                    <ul class="list-unstyled footer-link">
+                        <li class="d-flex">
+                            <span class="mr-3"><i class="fas fa-map-marker-alt"></i></span>
+                            <span>Almadina Almonaora St, Amman, Jordan</span>
+                        </li>
+                        <li class="d-flex">
+                            <span class="mr-3"><i class="fas fa-phone"></i></span>
+                            <span>+962 7 9999 8888</span>
+                        </li>
+                        <li class="d-flex">
+                            <span class="mr-3"><i class="fas fa-envelope"></i></span>
+                            <span>pharmacare@info.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p>
+                        Copyright &copy; 2025 All rights reserved to PharmaCare
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    </div>
+
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/jquery-ui.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/theme-toggle.js"></script>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>PharmaCare CartPage</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <link href="https://fonts.googleapis.com/css?family=Rubik:400,700|Crimson+Text:400,400i" rel="stylesheet">
+    <link rel="stylesheet" href="fonts/icomoon/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/jquery-ui.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/custom.css">
+    <link rel="stylesheet" href="css/custom2.css">
+    <link rel="stylesheet" href="css/custom3.css">
+
+
+</head>
+
+<body>
+    <div id="page-loader" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: var(--bg-color); display: flex; justify-content: center; align-items: center; z-index: 9999; transition: opacity 0.5s ease;">
+        <div style="text-align: center;">
+            <div class="loader" style="display: block;"></div>
+            <h3 style="margin-top: 20px; color: var(--primary-color);">Loading Cart...</h3>
+        </div>
+    </div>
+    <div class="toast-notification" id="toast-notification" aria-live="polite">
+        <i class="fas fa-check-circle"></i>
+        <span id="toast-message">Item added to cart!</span>
+    </div>
+
+    <div class="site-wrap">
+        <div class="site-navbar py-2">
+            <div class="container">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div class="logo">
+                        <div class="site-logo">
+                            <a href="index.html" class="js-logo-clone">PharmaCare</a>
+                        </div>
+                    </div>
+                    <div class="main-nav d-none d-lg-block">
+                        <nav class="site-navigation text-right text-md-center" role="navigation">
+                            <ul class="site-menu js-clone-nav d-none d-lg-block">
+                                <li class="active"><a href="index.html">Home</a></li>
+                                <li><a href="shop.html">Store</a></li>
+
+
+                                <li class="has-children">
+                                    <a href="#">Categories</a>
+                                    <ul class="dropdown">
+
+                                        <li><a style="color:black !important" href="#">Supplements</a></li>
+                                        <li class="has-children">
+                                            <a style="color:black !important" href="#">Vitamins</a>
+                                            <ul class="dropdown">
+                                                <li><a style="color:black !important" href="#">Supplements </a></li>
+                                                <li><a style="color:black !important" href="#">Vitamins</a></li>
+                                                <li><a style="color:black !important" href="#">Diet &amp; Nutrition</a></li>
+                                                <li><a style="color:black !important" href="#">Tea &amp; Coffee</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a style="color:black !important" href="#">Diet &amp; Nutrition</a></li>
+                                        <li><a style="color:black !important" href="#">Tea &amp; Coffee</a></li>
+                                    </ul>
+                                </li>
+
+
+
+                                <li><a href="about.html">About</a></li>
+                                <li><a href="contact.html">Contact</a></li>
+                               
+
+                            </ul>
+
+                        </nav>
+                    </div>
+
+                    <div class="icons d-flex align-items-center">
+                        <a href="#" class="icons-btn d-inline-block js-search-open"><span class="icon-search"></span></a>
+
+                        <a href="cart.html" class="icons-btn d-inline-block bag position-relative">
+                            <span class="icon-shopping-bag"></span>
+                            <span class="number" id="cart-count">0</span>
+                        </a>
+
+                        <div class="user-icon position-relative">
+                            <a href="#" class="icons-btn d-inline-block">
+                                <span class="icon-user"></span>
+                            </a>
+                            <div class="user-dropdown">
+                                <a href="../../Login - Sign up pages/LoginPage.html">Sign In</a>
+                                <a href="../../Login - Sign up pages/SignUpPage.html">Sign Up</a>
+                                <a href="account.html">My Account</a>
+                            </div>
+                        </div>
+                        <button id="theme-toggle-btn" class="btn  ml-2">
+                            <span class="moon-icon">🌙</span>
+                            <span class="sun-icon" style="display: none;">☀️</span>
+                        </button>
+                        <a href="#" class="site-menu-toggle js-menu-toggle ml-3 d-inline-block d-lg-none">
+                            <span class="icon-menu"></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="site-section">
+            <div class="container">
+                <div class="row mb-5">
+                    <form class="col-md-12" method="post">
+                        <div class="site-blocks-table">
+                            <table class="table table-bordered">
+                                <thead>
+                                    <tr ">
+                                        <th class="product-thumbnail text-black">Image</th>
+                                        <th class="product-name text-black">Product</th>
+                                        <th class="product-price text-black">Price</th>
+                                        <th class="product-quantity text-black">Quantity</th>
+                                        <th class="product-total text-black">Total</th>
+                                        <th class="product-remove text-black">Remove</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="product-thumbnail">
+                                            <img src="images/product_02.png" alt="Image" class="img-fluid">
+                                        </td>
+                                        <td class="product-name">
+                                            <h2 class="h5 text-black">Ibuprofen</h2>
+                                        </td>
+                                        <td class="text-black">$55.00</td>
+                                        <td>
+                                            <div class="input-group mb-3" style="max-width: 120px;">
+                                                <div class="input-group-prepend">
+                                                    <button class="text-black btn btn-outline-danger js-btn-minus" type="button">&minus;</button>
+                                                </div>
+                                                <input type="text" class="form-control text-center" value="1" placeholder=""
+                                                       aria-label="Example text with button addon" aria-describedby="button-addon1">
+                                                <div class="input-group-append">
+                                                    <button class="text-black btn btn-outline-danger js-btn-plus" type="button">&plus;</button>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td class="text-black">$49.00</td>
+                                        <td><a href="#" class="btn btn-danger height-auto btn-sm">X</a></td>
+                                    </tr>
+
+                                    <tr>
+                                        <td class="product-thumbnail">
+                                            <img src="images/product_01.png" alt="Image" class="img-fluid">
+                                        </td>
+                                        <td class="product-name">
+                                            <h2 class="h5 text-black">Bioderma</h2>
+                                        </td>
+                                        <td class="text-black">$49.00</td>
+                                        <td>
+                                            <div class="input-group mb-3" style="max-width: 120px;">
+                                                <div class="input-group-prepend">
+                                                    <button class="text-black btn btn-outline-danger js-btn-minus" type="button">&minus;</button>
+                                                </div>
+                                                <input type="text" class="form-control text-center" value="1" placeholder=""
+                                                       aria-label="Example text with button addon" aria-describedby="button-addon1">
+                                                <div class="input-group-append">
+                                                    <button class="text-black btn btn-outline-danger js-btn-plus" type="button">&plus;</button>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td class="text-black">$49.00</td>
+                                        <td><a href="#" class="btn btn-danger height-auto btn-sm">X</a></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="row mb-5">
+                            <div class="col-md-6 mb-3 mb-md-0">
+                                <button class="btn btn-danger btn-md btn-block">Update Cart</button>
+                            </div>
+                            <div class="col-md-6">
+                                <button class="text-black btn btn-outline-danger btn-md btn-block" onclick="window.location='shop.html'">Continue Shopping</button>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-12">
+                                <label class="text-black h4" for="coupon">Coupon</label>
+                                <p>Enter your coupon code if you have one.</p>
+                            </div>
+                            <div class="col-md-8 mb-3 mb-md-0">
+                                <input type="text" class="form-control py-3" id="coupon" placeholder="Coupon Code">
+                            </div>
+                            <div class="col-md-4">
+                                <button class="text-black btn btn-primary btn-md px-4">Apply Coupon</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 pl-5">
+                        <div class="row justify-content-end">
+                            <div class="col-md-7">
+                                <div class="row">
+                                    <div class="col-md-12 text-right border-bottom mb-5">
+                                        <h3 class="text-black h4 text-uppercase">Cart Totals</h3>
+                                    </div>
+                                </div>
+                                <div class="row mb-3">
+                                    <div class="col-md-6">
+                                        <span class="text-black">Subtotal</span>
+                                    </div>
+                                    <div class="col-md-6 text-right">
+                                        <strong class="text-black">$230.00</strong>
+                                    </div>
+                                </div>
+                                <div class="row mb-5">
+                                    <div class="col-md-6">
+                                        <span class="text-black">Total</span>
+                                    </div>
+                                    <div class="col-md-6 text-right">
+                                        <strong class="text-black">$230.00</strong>
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-md-12">
+                                        <button class=" btn btn-primary btn-lg btn-block" onclick="window.location='checkout.html'">
+                                            Proceed To Checkout
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Chat Section-->
+        <div class="chat-widget">
+            <div class="chat-button" id="chat-button" aria-label="Open chat">
+                <i class="fas fa-comments"></i>
+                <span class="notification-badge">1</span>
+            </div>
+            <div class="chat-panel bg-white rounded shadow-sm" id="chat-panel" style="display: none;">
+                <div class="chat-header text-white p-3 d-flex justify-content-between align-items-center" style="background-color:blue">
+                    <h5 class="m-0">PharmaCare Support</h5>
+                    <button class="close-chat bg-transparent border-0 text-white" id="close-chat" aria-label="Close chat">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="chat-messages p-3" id="chat-messages" style="height: 300px; overflow-y: auto;">
+                    <div class="message bot-message mb-3">
+                        <p class="mb-1">Hello! How can we help you today?</p>
+                        <small class="text-muted">Just now</small>
+                    </div>
+                </div>
+
+
+
+                <div class="chat-input">
+                    <input type="text"
+                           id="message-input"
+                           placeholder="Type a message..." />
+                    <button id="send-button">Send</button>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <a href="#" id="back-to-top" class="btn  rounded-circle p-3" style="position: fixed; bottom: 20px; right: 20px; display: none;background-color:blue">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <footer class="site-footer bg-light">
+        <div class="container">
+            <div class="row pt-5 mt-5">
+                <div class="col-md-4 mb-5">
+                    <h3>About Us</h3>
+                    <p>
+                        At PharmaCare, we're committed to providing trusted healthcare solutions to our community. With years of experience in our physical pharmacy, we've now expanded online to bring you the same quality care, convenience, and reliability.
+                    </p>
+                </div>
+                <div class="col-md-4 mb-5">
+                    <h3>Quick Links</h3>
+                    <ul class="list-unstyled footer-link">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Store</a></li>
+                        <li><a href="contact.html">Get In Touch</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-5">
+                    <h3>Contact Info</h3>
+                    <ul class="list-unstyled footer-link">
+                        <li class="d-flex">
+                            <span class="mr-3"><i class="fas fa-map-marker-alt"></i></span>
+                            <span>Almadina Almonaora St, Amman, Jordan</span>
+                        </li>
+                        <li class="d-flex">
+                            <span class="mr-3"><i class="fas fa-phone"></i></span>
+                            <span>+962 7 9999 8888</span>
+                        </li>
+                        <li class="d-flex">
+                            <span class="mr-3"><i class="fas fa-envelope"></i></span>
+                            <span>pharmacare@info.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p>
+                        Copyright &copy; 2025 All rights reserved to PharmaCare
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    </div>
+
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/jquery-ui.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/theme-toggle.js (2)"></script>
+    <script src="js/theme-toggle.js"></script>
+    <script src="js/theme-toggle.js (3)"></script>
+
+</body>
+
+</html>
